@@ -179,6 +179,11 @@ ul,ol{margin:0;padding:0;list-style:none}
 .cta-box .cta-btns{display:flex;flex-wrap:wrap;gap:9px;margin-top:2px}
 .cta-box .btn-line{background:transparent;border:1px solid rgba(255,255,255,.28);color:#fff}
 .cta-box .btn-line:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.5)}
+/* 본문 링크 색·밑줄 규칙이 안쪽 버튼에 상속되지 않도록 */
+.cbody .cta-box a.btn{color:#fff;border-bottom:0;padding-bottom:15px}
+.cbody .cta-box a.btn-sm{padding-bottom:11px}
+.cbody .cta-box a.btn-line{color:#fff;border:1px solid rgba(255,255,255,.28)}
+.cbody .cta-box a.btn-teal{color:#fff;border:0}
 
 /* ---------- article footer : tags / nav ---------- */
 .cfoot{background:var(--paper);padding:40px 0 60px}
